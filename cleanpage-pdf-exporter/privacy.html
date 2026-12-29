@@ -52,18 +52,18 @@
     <div class="product__layout">
       <article class="sheet">
         <h1>Privacy Policy — CleanPage PDF Exporter</h1>
-        <p class="product__lede">Last updated: 2026-12-25</p>
+        <p class="product__lede">Last updated: 2026-12-28</p>
         <p>CleanPage PDF Exporter is an independent browser extension. It is not affiliated with, endorsed by, or sponsored by Notion Labs, Inc.</p>
 
         <h2>What the extension does</h2>
-        <p>The extension exports the Notion page that is currently open in the browser. It reads that page only after you click the extension and choose export. It rebuilds the page in an extension preview tab. You then use the browser print dialog and choose Save as PDF.</p>
+        <p>The extension exports the Notion page that is currently open in the browser and, if you choose, up to 10 linked subpages. It accesses the page only after you click the extension. When the popup opens, it checks the page title, linked subpages, and collapsed toggles to show export options. It rebuilds the page in an extension preview tab. You then use the browser print dialog and choose Save as PDF.</p>
 
         <h2>What data is handled</h2>
-        <p>When you start an export, the extension reads content from the open page, including text, lists, tables, and images that are part of that page.</p>
+        <p>When you start an export, the extension reads content from the open page and any subpages you selected, including text, lists, tables, and images that are part of those pages. To read subpages, it opens them one by one in the same tab and then returns to the original page. For timeline views, the extension also sends read-only requests to the same Notion site to retrieve the dates of the timeline items. If an image has not finished loading when the page is read, the extension sends read-only requests to the current Notion site to retrieve the original address of that image, so the preview can load it. These requests go only to that Notion site.</p>
         <p>It stores, in the browser's local extension storage (<code>chrome.storage.local</code>):</p>
         <ul class="feature-list">
           <li>the extracted page content, so the preview tab can show it</li>
-          <li>your paper size, orientation, margin, and divider page-break setting</li>
+          <li>your paper size, orientation, margin, divider page-break, preview zoom, and onboarding settings</li>
             </ul>
         <p>This data stays in your browser profile. The extension code does not send page content to a developer server. It has no analytics and no account login.</p>
 
