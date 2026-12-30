@@ -40,6 +40,7 @@
 </script>
 <link rel="stylesheet" href="styles.css" />
 <link rel="stylesheet" href="home.css" />
+<noscript><style>.reveal { opacity: 1; transform: none; transition: none; }</style></noscript>
 </head>
 <body>
 <a class="skip" href="#works">跳到正文</a>
@@ -81,7 +82,7 @@
         </div>
       </div>
       <div class="hero__index reveal reveal--late">
-        <p class="hero__index-title">能用的作品</p>
+        <p class="hero__index-title">代表作</p>
         <ul class="work-index">
           <li>
             <a href="#planner"><strong>橦云手帐</strong><span>已发布 v1.2.8</span></a>
@@ -113,7 +114,7 @@
       <div class="section__head reveal">
         <p class="kicker">Works</p>
         <h2>代表作</h2>
-        <p class="section__lede">下面五件是现在能下载，或能打开介绍页看的作品。已合并但还没发版的改动，不写成可以下载。</p>
+        <p class="section__lede">从日常记录到运行项目、管理代码和调试接口，直接选一个下载或了解详情。</p>
       </div>
 
       <article class="feature reveal" id="planner">
@@ -121,13 +122,12 @@
           <p class="tag-line"><span class="pill pill--accent">已发布 v1.2.8</span><span class="mono">tongyun-planner</span></p>
           <h3>橦云手帐</h3>
           <p>本地优先的桌面手帐，把待办、四象限、日记和专注放在同一个窗口里。</p>
-          <p class="feature__note">之后合进主干的改动，比如待办清单的批量操作，还不在这个安装包里。</p>
           <div class="feature__cta">
             <a class="btn btn--primary" href="https://github.com/dangzhuotong/tongyun-planner/releases/latest" target="_blank" rel="noopener">下载最新版</a>
             <a class="btn btn--ghost" href="products/tongyun-planner.html">产品介绍</a>
             <a class="btn btn--ghost" href="https://github.com/dangzhuotong/tongyun-planner" target="_blank" rel="noopener">查看源码</a>
           </div>
-          <p class="fineprint">Windows、macOS、Linux。安装包尚未做代码签名与 Apple 公证。</p>
+          <p class="fineprint">Windows、macOS、Linux。安装包尚未做代码签名与 Apple 公证，首次打开时系统可能会提示。</p>
         </div>
         <figure class="feature__shot">
           <img src="assets/works/planner-v1.2.8-home.webp" width="1020" height="720" alt="橦云手帐 v1.2.8 首页：今日回顾、历史上的今天与今日习惯" loading="lazy" />
@@ -139,12 +139,12 @@
           <p class="tag-line"><span class="pill pill--accent">已发布 v0.2.1</span><span class="mono">tongyun-dev</span></p>
           <h3>本地开发机 <span class="en">tongyun-dev</span></h3>
           <p>把电脑上的各个开发项目登记到一处，一键启停、看状态、跟日志。</p>
-          <p class="feature__note">之后合进主干的改动，比如桌面 App 启动时自带本机 Agent HTTP 服务，还不在这个安装包里。</p>
           <div class="feature__cta">
             <a class="btn btn--primary" href="https://github.com/dangzhuotong/tongyun-dev/releases/latest" target="_blank" rel="noopener">下载最新版</a>
             <a class="btn btn--ghost" href="products/tongyun-dev.html">产品介绍</a>
             <a class="btn btn--ghost" href="https://github.com/dangzhuotong/tongyun-dev" target="_blank" rel="noopener">查看源码</a>
           </div>
+          <p class="fineprint">Windows、macOS、Linux。安装包尚未做代码签名与 Apple 公证，首次打开时系统可能会提示。</p>
         </div>
         <figure class="feature__shot">
           <img src="assets/works/tongyun-dev-v0.2.1.webp" width="1100" height="740" alt="tongyun-dev v0.2.1：演示项目 notes-api 已就绪，下方是实时日志" loading="lazy" />
@@ -161,6 +161,7 @@
             <a class="btn btn--ghost" href="products/tongyun-git.html">产品介绍</a>
             <a class="btn btn--ghost" href="https://github.com/dangzhuotong/tongyun-git" target="_blank" rel="noopener">查看源码</a>
           </div>
+          <p class="fineprint">Windows、macOS、Linux。安装包尚未做代码签名与 Apple 公证，首次打开时系统可能会提示。</p>
         </div>
         <figure class="feature__shot">
           <img src="assets/works/tongyun-git-v0.1.1.webp" width="1280" height="800" alt="tongyun-git v0.1.1：演示仓库 notes-app 的改动列表和 src/math.js 的差异" loading="lazy" />
@@ -177,6 +178,7 @@
             <a class="btn btn--ghost" href="products/tongyun-api.html">产品介绍</a>
             <a class="btn btn--ghost" href="https://github.com/dangzhuotong/tongyun-api" target="_blank" rel="noopener">查看源码</a>
           </div>
+          <p class="fineprint">Windows、macOS、Linux。安装包尚未做代码签名与 Apple 公证，首次打开时系统可能会提示。</p>
         </div>
         <figure class="feature__shot">
           <img src="assets/works/tongyun-api-v0.2.1.webp" width="1280" height="820" alt="tongyun-api v0.2.1：向演示接口发送 GET 请求，返回 200" loading="lazy" />
@@ -191,7 +193,8 @@
           <ul class="feature-list">
             <li>当前版本免费。</li>
             <li>页面在浏览器本地重排，不上传给开发者。</li>
-            <li>导出时可能向当前 Notion 站点发只读请求，部分图片从原站点加载。</li>
+            <li>导出时可能向当前 Notion 站点发只读请求，读取时间线日期或图片地址；部分图片从图片所在站点加载。</li>
+            <li>导出后，扩展会尝试恢复原页面。</li>
           </ul>
           <div class="feature__cta">
             <a class="btn btn--primary" href="cleanpage-pdf-exporter/index.html">公开介绍页</a>
@@ -205,24 +208,29 @@
     </div>
   </section>
 
+  <section class="section" id="how">
+    <div class="container">
+      <div class="section__head reveal">
+        <p class="kicker">How I work</p>
+        <h2>工作方式</h2>
+        <p class="section__lede">橦云是我的一人团队：和 AI 结对开发，方案、审查和验收由我负责。工具尽量做到本地优先，数据默认留在你自己的设备上，同步与否由你决定。</p>
+      </div>
+    </div>
+  </section>
+
   <section class="section section--tint" id="history">
-    <span id="how"></span>
     <div class="container">
       <div class="section__head reveal">
         <p class="kicker">History</p>
         <h2>开发经历</h2>
-        <p class="section__lede">只记公开仓库里能对上的提交和 Release。日期按北京时间。</p>
       </div>
       <ol class="history reveal">
-        <li><time datetime="2024-11-06">2024.11.06</time><p>技术笔记站 Vuepress-Site 的第一次提交。</p></li>
-        <li><time datetime="2026-06-26">2026.06.26</time><p>橦云手帐仓库的第一次提交。</p></li>
-        <li><time datetime="2026-07-27">2026.07.27</time><p>橦云手帐发布 v1.0.0。</p></li>
-        <li><time datetime="2026-09-27">2026.09.27</time><p>个人主页第一次提交，说明写的是「首发：卓橦个人主页」。</p></li>
-        <li><time datetime="2026-10-16">2026.10.16</time><p>桌面 Git 发布 v0.1.0，本地开发机发布 v0.2.0，橦云接口发布 v0.2.0。</p></li>
-        <li><time datetime="2026-10-19">2026.10.19</time><p>本地开发机发布 v0.2.1，桌面 Git 发布 v0.1.1，橦云接口发布 v0.2.1。</p></li>
-        <li><time datetime="2026-10-20">2026.10.20</time><p>橦云数据库发布 v0.1.1，只有 macOS 压缩包。</p></li>
-        <li><time datetime="2026-11-02">2026.11.02</time><p>橦云工作台 tongyun-studio 发布 v0.1.0。</p></li>
-        <li><time datetime="2026-12-21">2026.12.21</time><p>橦云手帐发布 v1.2.8，这是目前的最新 Release。</p></li>
+        <li><time datetime="2024-11">2024.11</time><p>用 VuePress 搭了技术笔记站，把 Java、Spring Boot 和数据库的学习笔记整理到一起。</p></li>
+        <li><time datetime="2026-07-27">2026.06–07</time><p>从 6 月开始做橦云手帐，7 月发布 v1.0.0，把四象限待办、番茄钟、翻页日记、习惯打卡和可选的 WebDAV 同步带到 Windows 和 macOS 桌面上。</p></li>
+        <li><time datetime="2026-09-27">2026.09</time><p>搭起个人主页，集中介绍橦云手帐和技术笔记站，并提供手帐的下载入口。</p></li>
+        <li><time datetime="2026-10">2026.10</time><p>发布三款开发工具：本地开发机统一启停本机项目并查看日志，桌面 Git 用图形界面查看改动、暂存和提交，橦云接口把调试请求保存成可放进 Git 的文本文件。</p></li>
+        <li><time datetime="2026-11">2026.10–11</time><p>发布数据库工作台，连接 SQLite、MySQL 和 Redis，改数据前可预览 SQL；随后为橦云工作台提供安装包，把文件、运行、接口、数据和 Git 放进同一个窗口。</p></li>
+        <li><time datetime="2026-12-21">2026.10–12</time><p>橦云手帐新增 Linux 版和应用内更新，随后加入待办筛选和内置资讯阅读插件，当前版本为 v1.2.8。</p></li>
       </ol>
     </div>
   </section>
@@ -243,7 +251,7 @@
         <article class="mini reveal">
           <p class="tag-line"><span class="mono">tongyun-studio</span></p>
           <h3><a href="https://github.com/dangzhuotong/tongyun-studio" target="_blank" rel="noopener">橦云工作台</a></h3>
-          <p>把文件、运行、接口、数据和 Git 放进一个桌面窗口。最新 Release 的标签是 v0.1.1-rc.1，名称和安装包仍是 0.1.0。</p>
+          <p>把文件、运行、接口、数据和 Git 放进一个桌面窗口。</p>
           <div class="mini__links"><a class="link" href="https://github.com/dangzhuotong/tongyun-studio" target="_blank" rel="noopener">仓库 <span aria-hidden="true">→</span></a></div>
         </article>
         <article class="mini reveal">
@@ -300,14 +308,10 @@
             </span>
             <div>
               <p class="channel__platform">小红书</p>
-              <h3>橦栖云 <span class="soon">2026.10 上线</span></h3>
+              <h3>橦栖云</h3>
             </div>
           </div>
-          <p class="channel__desc">心理学知识动画短片：把一个心理学概念，讲成一分钟的小故事。</p>
-          <div class="coming">
-            <span class="coming__label">即将上线</span>
-            <p>之后也会同步到视频号与抖音</p>
-          </div>
+          <p class="channel__desc">开发内容筹备中。</p>
           <p class="channel__hint">小红书搜索「橦栖云」</p>
         </article>
 

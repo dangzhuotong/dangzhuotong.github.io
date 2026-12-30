@@ -81,3 +81,11 @@
   .feature--flip .feature__copy, .feature--flip .feature__shot { order: initial; }
   .history li { grid-template-columns: 1fr; gap: 4px; }
 }
+
+/* 首页首屏直接显示，避免首次打开时看不到内容 */
+.hero--dev .reveal { opacity: 1; transform: none; transition: none; }
+.fineprint, .section .fineprint { color: var(--text-2); }
+#how .section__head { margin-bottom: 0; }
+@media (scripting: none) {
+  .reveal { opacity: 1; transform: none; transition: none; }
+}

@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>CleanPage PDF Exporter · 卓橦</title>
-<meta name="description" content="CleanPage PDF Exporter is a free extension that exports the open Notion page and optional subpages to a clean, paginated PDF locally." />
+<meta name="description" content="CleanPage PDF Exporter exports the open Notion page and optional subpages to a clean, paginated PDF. The current version is free." />
 <meta name="color-scheme" content="light dark" />
 <meta name="author" content="卓橦" />
 <link rel="canonical" href="https://dangzhuotong.github.io/cleanpage-pdf-exporter/" />
@@ -53,7 +53,7 @@
       <article class="sheet">
         <p class="tag-line"><span class="mono">CleanPage PDF Exporter</span></p>
         <h1>CleanPage PDF Exporter</h1>
-        <p class="product__lede">A free browser extension that exports the Notion page currently open in your browser, and optionally its subpages, to a clean, paginated PDF. The pages are rebuilt in an extension preview tab, and you save the file with the browser print dialog (Save as PDF).</p>
+        <p class="product__lede">A browser extension that exports the Notion page currently open in your browser, and optionally its subpages, to a clean, paginated PDF. Pages are rearranged locally in an extension preview tab and are not uploaded to the developer. You save the file with the browser print dialog (Save as PDF). The current version is free.</p>
         <h2>How to use it</h2>
         <ul class="feature-list">
           <li><b>1. Open a Notion page</b>Open a page on notion.so, notion.site, or app.notion.com and click the CleanPage PDF Exporter icon.</li>
@@ -63,19 +63,19 @@
         </ul>
         <h2>What it does</h2>
         <ul class="feature-list">
-          <li><b>Free exports</b>Unlimited PDF exports with no watermark. This version has no paid tier and does not collect payments.</li>
+          <li><b>Free exports</b>PDF exports are free and have no watermark in the current version. The current version has no paid tier and does not collect payments.</li>
           <li><b>Merge subpages</b>Combine the current page with up to 10 subpages on the same site into one PDF. By default, only the selected direct subpages are included. Enable nested subpages to also include their direct subpages: up to 2 levels below the current page and 10 subpages in total. Duplicate pages, cycles, and pages on other sites are skipped. Each subpage starts on a new page, and the preview lists the merged pages so you can jump between them. The extension opens each selected subpage in the same tab and then returns to the original page.</li>
           <li><b>Pages, images, and databases</b>Rebuilds headings, toggles, lists, quotes, callouts, columns, equations, code blocks, and images. Gallery databases are exported as card grids with cover images; board and list views are also supported.</li>
           <li><b>Wide tables</b>Fits wide tables to the page, switches to landscape when needed, and splits very wide tables into readable groups of columns.</li>
           <li><b>Print preview</b>Shows the expected page count and lets you choose A4 or Letter, portrait or landscape, margins, and preview zoom. Add manual page breaks or turn Notion dividers into page breaks.</li>
           <li><b>Save as PDF</b>Uses the browser print dialog. The extension does not write the PDF file by itself.</li>
-          <li><b>Your original page</b>After export, the extension restores the original page, its scroll position, any toggles it expanded, and any images it temporarily changed.</li>
-          <li><b>Local</b>The extracted pages and your settings stay in the browser's local extension storage. The extension does not upload your pages to the developer.</li>
+          <li><b>Your original page</b>After export, the extension attempts to restore the original page, its scroll position, any toggles it expanded, and any images it temporarily changed. If it cannot restore the original page, it asks you to return manually.</li>
+          <li><b>Local</b>Pages are rearranged locally in your browser and are not uploaded to the developer. During export, the extension may send read-only requests to the current Notion site to retrieve timeline dates or original image addresses. Some images are loaded from the sites that host them. The extracted pages and your settings stay in the browser's local extension storage.</li>
         </ul>
         <h2>If something goes wrong</h2>
         <ul class="feature-list">
           <li>If a selected subpage cannot be read, the extension tries once more. If it still cannot read it, the preview names the skipped subpage.</li>
-          <li>If an export times out, the extension stops reading and restores the original page and images so you can retry. If it cannot return to the original page, it stops and asks you to return manually.</li>
+          <li>If an export times out, the extension stops reading and attempts to restore the original page and images so you can retry. If it cannot return to the original page, it stops and asks you to return manually.</li>
           <li>If an image is missing from the preview, the preview shows a warning.</li>
         </ul>
         <h2>Limitations</h2>
@@ -94,7 +94,7 @@
       <span class="brand__mark" aria-hidden="true">橦</span>
       <div>
         <p class="footer__name">卓橦 · 橦云 Tongyun</p>
-        <p class="footer__tag">一个人，一支 AI 团队，慢慢做好用的东西。</p>
+        <p class="footer__tag">橦云 · 一人团队</p>
       </div>
     </div>
     <nav class="footer__links" aria-label="页脚链接">

@@ -15,7 +15,7 @@
 
 **技术栈：** 仓库里的校验、打包和试跑是 Python 脚本。
 
-**仓库：** https://github.com/dangzhuotong/tongyun-skills
+**仓库：** dangzhuotong/tongyun-skills（私有）
 
 **安装 / Release：** 仓库现为私有，自用。README 没有写 Release。仓库私有，不对外 npm 安装，不承诺公开安装源。
 
@@ -23,6 +23,6 @@
 
 **状态：** 可用
 
-新 skill 按 [AGENTS.md](https://github.com/dangzhuotong/tongyun-skills/blob/master/AGENTS.md) 加，不要往这个仓库塞无关内容。细节看 AGENTS.md 和 [docs/authoring.md](https://github.com/dangzhuotong/tongyun-skills/blob/master/docs/authoring.md)。
+新 skill 按 AGENTS.md 加，不要往这个仓库塞无关内容。细节看 AGENTS.md 和 docs/authoring.md。
 
 `test_skills.py` 会校验 `SKILL.md` 并跑每个 skill 的 `tests/`。不用先装到 `~/.cursor/skills`。`tong-cover` 的测试需要 Pillow：`pip install pillow`。本机网页只绑 `127.0.0.1`，默认打开 http://127.0.0.1:8765 。
